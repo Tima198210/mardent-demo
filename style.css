@@ -208,3 +208,5 @@ a.review-card:hover { border-color: var(--sub); background: var(--paper); }
 @media (max-width: 759px) {
   .review-layout-combined { grid-template-columns: minmax(0, 1fr); }
 }
+.contact-map { grid-column: 1 / -1; display: grid; gap: 10px; justify-items: start; min-width: 0; }
+.contact-map iframe { display: block; width: 100%; height: clamp(190px, 28vw, 260px); border: 0; border-radius: 16px; background: var(--white); }
